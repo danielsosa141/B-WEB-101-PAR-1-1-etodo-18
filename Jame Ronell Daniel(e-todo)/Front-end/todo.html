@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="todo.css" />
+    <title>E-todo</title>
+  </head>
+  <body>
+    <header>
+      <h1>Your to do list</h1>
+    </header>
+
+    <div class="box2">
+      <div class="box1">
+        <form action="">
+          <input type="text" id="taskInput" placeholder="Task Title  *" />
+          <textarea
+            id="taskDescription"
+            placeholder="Description *"
+            rows="2"
+            required
+          ></textarea>
+          <label for="yo">Status :</label>
+          <select id="statusSelect">
+            <option value="not started">Not started</option>
+            <option value="todo">Todo</option>
+            <option value="inProgress">In progress</option>
+            <option value="done">Done</option>
+          </select>
+          <label for="priority">Priority</label>
+          <select id="prioritySelect">
+            <option value="low">Low</option>
+            <option value="midium">Midium</option>
+            <option value="high">High</option>
+          </select>
+
+          <label for="dueDate">due Time:</label>
+          <input type="datetime-local" id="dueDate" />
+          <input type="checkbox" name="urgent" id="yo" />
+          <button id="newTask" type="submit">+</button>
+        </form>
+
+        <ul>
+          <li></li>
+        </ul>
+      </div>
+
+      <div class="complet">
+        <button type="submit">Reset</button>
+      </div>
+    </div>
+    <script src="api.js"></script>
+    <script src="todo.js"></script>
+  </body>
+</html>

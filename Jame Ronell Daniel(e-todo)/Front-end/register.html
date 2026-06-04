@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REGISTER PAGE</title>
+    <link rel="stylesheet" href="register.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>REGISTER PAGE</h1>
+    </div>
+    <div class="container">
+      <div class="main-box">
+        <div class="form-box">
+          <h2>Enter your informations :</h2>
+          <form id="registerForm" action="index.html">
+            <div class="input-group">
+              <label for="firstName">First name</label>
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  name="firstName"
+                  id="firstName"
+                  required
+                  minlength="2"
+                />
+              </div>
+              <div class="error-message" id="firstNameError">
+                ❌ Le prénom doit contenir au moins 2 caractères
+              </div>
+            </div>
+            <div class="input-group">
+              <label for="lastName">Last name</label>
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  name="lastName"
+                  id="name"
+                  required
+                  minlength="2"
+                />
+              </div>
+              <div class="error-message" id="lastNameError">
+                ❌ Le nom doit contenir au moins 2 caractères
+              </div>
+            </div>
+            <div class="input-group">
+              <label for="email">E-mail</label>
+              <div class="input-wrapper">
+                <input type="email" name="email" id="email" required />
+              </div>
+              <div class="error-message" id="emailError">
+                ❌ Veuillez entrer une adresse e-mail valide
+              </div>
+            </div>
+            <div class="input-group">
+              <label for="password">Password</label>
+              <div class="password-wrapper">
+                <input
+                  type="password"
+                  name="password"
+                  id="password"
+                  required
+                  minlength="12"
+                />
+                <button
+                  type="button"
+                  class="toggle-password"
+                  onclick="togglePassword('password')"
+                >
+                  👁️
+                </button>
+              </div>
+              <div class="password-strength">
+                <div class="strength-bar">
+                  <div class="strength-fill" id="strengthBar"></div>
+                </div>
+                <span id="strengthText"></span>
+              </div>
+              <div id="message">
+                <h3>Le mot de passe devra contenir les éléments suivants :</h3>
+                <p id="letter" class="invalid">Une lettre minuscule</p>
+                <p id="capital" class="invalid">Une lettre majuscule</p>
+                <p id="spe" class="invalid">Un caractère spécial</p>
+                <p id="number" class="invalid">Un chiffre</p>
+                <p id="length" class="invalid">12 caractères minimum</p>
+              </div>
+            </div>
+            <button type="submit" class="submit-btn">CONFIRM</button>
+          </form>
+        </div>
+        <div class="links-box">
+          <a href="index.html">Have you already an account ?</a>
+        </div>
+      </div>
+    </div>
+    <script src="api.js"></script>
+    <script src="index-register.js"></script>
+    <script src="register.js"></script>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LOGIN PAGE</title>
+    <link rel="stylesheet" href="register.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>LOGIN PAGE</h1>
+    </div>
+    <div class="container">
+      <div class="main-box">
+        <div class="form-box">
+          <h2>Enter your informations :</h2>
+          <form id="loginForm" action="todo.html">
+            <div class="input-group">
+              <label for="email">E-mail</label>
+              <div class="input-wrapper">
+                <input type="email" name="Id" id="email" required />
+              </div>
+              <div class="error-message" id="emailError">
+                ❌ Veuillez entrer une adresse e-mail valide
+              </div>
+            </div>
+            <div class="input-group">
+              <label for="password">Password</label>
+              <div class="password-wrapper">
+                <input
+                  type="password"
+                  name="password"
+                  id="password"
+                  required
+                  minlength="12"
+                />
+                <button
+                  type="button"
+                  class="toggle-password"
+                  onclick="togglePassword('password')"
+                >
+                  👁️
+                </button>
+              </div>
+              <div class="error-message" id="passwordError">
+                ❌ Le mot de passe doit contenir au moins 12 caractères
+              </div>
+            </div>
+            <button type="submit" class="submit-btn">CONFIRM</button>
+          </form>
+        </div>
+        <div class="links-box">
+          <a href="password.html">Forgot password ?</a>
+          <a href="register.html">New account</a>
+        </div>
+      </div>
+    </div>
+    <script src="api.js"></script>
+    <script src="index.js"></script>
+    <script src="index-register.js"></script>
+  </body>
+</html>

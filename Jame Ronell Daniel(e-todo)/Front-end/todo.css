@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ffb347, #ffcc99, #ff99cc, #ffff99);
+    min-height: 100vh;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+header {
+    background: rgba(255, 182, 193, 0.553);
+    padding: 30px;
+    border-radius: 30px;
+    border: 4px solid #333;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #000000;
+    flex: 1;
+}
+
+.switch-user-btn {
+    padding: 10px 20px;
+    background: #6c757d;
+    color: white;
+    border: 3px solid #333;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.switch-user-btn:hover {
+    background: #5a6268;
+    transform: scale(1.05);
+}
+
+.box2 {
+    max-width: 1000px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.box1 {
+    background: rgba(255, 192, 203, 0.29);
+    padding: 40px;
+    border-radius: 30px;
+    border: 4px solid #333;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+form {
+    background: rgba(255, 182, 193, 0.8);
+    padding: 25px;
+    border-radius: 20px;
+    border: 3px solid #333;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+#taskInput {
+    flex: 1;
+    padding: 12px 20px;
+    font-size: 1.1em;
+    border: 3px solid #333;
+    border-radius: 25px;
+    outline: none;
+}
+
+#statusSelect, #prioritySelect, #dueDate {
+    display: flex;
+    flex: 0.8;  
+    padding: 8px 15px;  
+    font-size: 1em;
+    border: 3px solid #333;
+    border-radius: 25px;
+    outline: none;
+}   
+
+form label {
+    font-weight: bold;
+    color: #333;
+    font-size: 1em;
+}
+
+#yo {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+
+#newTask {
+    background: white;
+    border: 3px solid #333;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 2em;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#newTask:hover {
+    background: #f0f0f0;
+    transform: scale(1.1);
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: white;
+    padding: 15px 20px;
+    margin-bottom: 12px;
+    border-radius: 15px;
+    border: 3px solid #333;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.3s;
+    font-size: 1.1em;
+}
+
+li:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+li.urgent {
+    background: #ffcccb;
+    border-color: #ff0000;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+}
+
+li.completed {
+    opacity: 0.6;
+    text-decoration: line-through;
+}
+
+li input[type="checkbox"] {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+
+li span {
+    flex: 1;
+    color: #333;
+}
+
+li button {
+    padding: 8px 15px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.2em;
+    transition: all 0.3s;
+    background: white;
+}
+
+li button:hover {
+    transform: scale(1.1);
+}
+
+.urgent-btn {
+    background: transparent;
+    border: none;
+    font-size: 1.5em;
+}
+
+.delete-btn {
+    background: #ff6b6b;
+    color: white;
+    border-color: #333;
+}
+
+.delete-btn:hover {
+    background: #ff5252;
+}
+
+.complet {
+    text-align: center;
+}
+
+.complet button {
+    padding: 15px 40px;
+    background: white;
+    border: 3px solid #333;
+    border-radius: 15px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.complet button:hover {
+    background: #f0f0f0;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    header h1 {
+        font-size: 1.8em;
+    }
+    
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    li {
+        flex-wrap: wrap;
+    }
+}

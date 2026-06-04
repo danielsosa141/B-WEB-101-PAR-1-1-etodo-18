@@ -1,0 +1,3 @@
+#ignore fichier sensible et lourds 
+node_modules/
+.env 
